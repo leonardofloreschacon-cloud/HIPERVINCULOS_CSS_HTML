@@ -1,0 +1,92 @@
+nav {
+    background: #ff9933; /* Color Naranja de la barra */
+    height: 70px;
+    width: 100%;
+    position: fixed; 
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.enlace {
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-logo {
+    height: 50px;
+    margin-right: 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li {
+    line-height: 70px;
+    margin: 0 10px;
+}
+
+nav ul li a {
+    color: white; /* Color del texto de las opciones */
+    font-size: 16px;
+    padding: 7px 13px;
+    border-radius: 3px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: background 0.5s;
+}
+
+/* ESTILO QUE ACTIVA EL COLOR AMARILLO/NARANJA OSCURO AL PASAR EL RATÓN */
+nav ul li a:hover {
+    background: #e68a2e; /* Un color similar al amarillo o naranja más oscuro para la opción */
+}
+
+.checkbtn {
+    font-size: 30px;
+    color: white;
+    float: right;
+    line-height: 70px;
+    margin-right: 40px;
+    cursor: pointer;
+    display: none; 
+}
+
+#check {
+    display: none;
+}
+
+@media (max-width: 858px) {
+    .checkbtn {
+        display: block; 
+    }
+    nav ul {
+        position: fixed;
+        width: 100%;
+        height: 100vh;
+        background: #444;
+        top: 70px;
+        left: -100%;
+        text-align: center;
+        transition: all 0.5s;
+        flex-direction: column;
+    }
+    nav ul li {
+        margin: 30px 0;
+        line-height: 30px;
+    }
+    nav ul li a {
+        font-size: 20px;
+        display: block;
+    }
+    #check:checked ~ ul {
+        left: 0; 
+    }
+}

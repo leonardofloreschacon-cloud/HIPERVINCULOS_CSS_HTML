@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/fc62e361d.js" crossorigin="anonymous"></script>
+    
+    <link rel="stylesheet" href="EstiloNav.css">
+    <link rel="stylesheet" href="content.css">
+    <link rel="stylesheet" href="nosotros.css"> 
+</head>
+<body>
+    <nav>
+        <input type="checkbox" id="check">
+        <label for="check" class="checkbtn">
+            <i class="fas fa-bars"></i>
+        </label>
+        <a href="#" class="enlace">
+            <img src="logo.png" class="navbar-logo">
+        </a>
+        <ul>
+            <li><a class="fa-solid fa-house" href="#" onclick="cargarPagina('inicio.html')">Inicio</a></li>
+            <li><a class="fa-solid fa-address-card" href="#" onclick="cargarPagina('nosotros.html')">Nosotros</a></li>
+            <li><a class="fa-solid fa-phone" href="#" onclick="cargarPagina('contactenos.html')">Contáctenos</a></li>
+            <li><a class="fa-brands fa-servicestack" href="#" onclick="cargarPagina('servicios.html')">Servicios</a></li>
+            <li><a class="fa-brands fa-windows" href="#" onclick="cargarPagina('productos.html')">Productos</a></li>
+        </ul>
+    </nav>
+    
+    <div class="Contenido" id="contenido">
+        Aquí se cargará el contenido de otras páginas
+    </div>
+
+    <footer>
+        Espacio para las redes sociales, enlaces y otros..........
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
